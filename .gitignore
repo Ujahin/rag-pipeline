@@ -1,0 +1,23 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated vector index
+index/*
+!index/.gitkeep
+
+# Test and editor caches
+.pytest_cache/
+.mypy_cache/
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
