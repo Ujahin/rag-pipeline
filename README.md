@@ -4,6 +4,18 @@ A command-line Retrieval-Augmented Generation (RAG) application that lets you as
 
 The project combines **local document processing and vector search** with **LLM answer generation through the Groq API**. Your PDFs, extracted text, embeddings, and vector index are stored on your computer. Only the retrieved passages and your question are sent to Groq for answer generation.
 
+ **I used a pdf of book about the concept of machine learning** available in the data folder. So when I ask any question related to machine learning, it gives answer after the rage pipeline execution.  
+
+ Example 1:  
+ <img width="645" height="158" alt="image" src="https://github.com/user-attachments/assets/68d4e619-d4c3-47b7-834c-4254f29ff59a" />   
+
+ Example 2:  
+ <img width="641" height="266" alt="image" src="https://github.com/user-attachments/assets/6f804e9e-e01f-4ff1-9b05-3b807b2bcd43" />
+
+ 
+
+
+
 ## How the RAG Pipeline Works
 
 When you add PDFs and ask a question, the application follows this process:
